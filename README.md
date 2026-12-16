@@ -19,7 +19,6 @@ SKILL.md 的 agent。
 | [视线阻断与王家卫美学进阶](skills/视线阻断与王家卫美学进阶/SKILL.md) | A composition system from physical soft-occlusion (foreground blocking for depth and tension) to Wong Kar-wai / Christopher Doyle style emotional occlusion through light, medium, space and time. |
 | [红果短剧爆款编剧专家](skills/红果短剧爆款编剧专家/SKILL.md) | Short-drama screenwriting for the Hongguo platform: submission package format, first-10-seconds hooks, episode rhythm, reversal beats. |
 | [ai-视觉艺术总监](skills/ai-视觉艺术总监/SKILL.md) | Multi-turn guided interview that builds a highly detailed image description and emits it as a structured JSON prompt. |
-| [active-learning](skills/active-learning/SKILL.md) | Stops agents from giving up too early: classify the problem, de-sensitize and search GitHub/the web, screen candidates, confirm with the user, deposit proven methods into memory. |
 
 ## Install
 
