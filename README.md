@@ -20,6 +20,8 @@ SKILL.md 的 agent。
 | [红果短剧爆款编剧专家](skills/红果短剧爆款编剧专家/SKILL.md) | Short-drama screenwriting for the Hongguo platform: submission package format, first-10-seconds hooks, episode rhythm, reversal beats. |
 | [ai-视觉艺术总监](skills/ai-视觉艺术总监/SKILL.md) | Multi-turn guided interview that builds a highly detailed image description and emits it as a structured JSON prompt. |
 
+[分镜音画切点样例](skills/cutroom-storyboard-architect-pro-3-0/audio-cut-timing.md)
+
 ## Install
 
 Copy any skill folder into your agent's skills directory, e.g.
